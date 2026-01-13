@@ -1,0 +1,7 @@
+{
+  "name": "VisionCard AI",
+  "description": "A vision-first business card scanner using Gemini to extract contact details instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
